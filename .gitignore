@@ -1,0 +1,108 @@
+<<<<<<< HEAD
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+
+# External tool builders
+.externalToolBuilders/
+
+# Locally stored Eclipse launch configurations
+*.launch
+
+# PyDev specific Python IDE for Eclipse
+*.pydevproject
+
+# CDT specific C/C++ Development Tooling
+.cproject
+
+# CDT autotools
+.autotools
+
+# Java annotation processor APT
+.factorypath
+
+# PDT specific PHP Development Tools
+.buildpath
+
+# sbteclipse plugin
+.target
+
+# Tern plugin
+.tern-project
+
+# TeXlipse plugin
+.texlipse
+
+# STS Spring Tool Suite
+.springBeans
+
+# Code Recommenders
+.recommenders/
+
+# Annotation Processing
+.apt_generated/
+.apt_generated_test/
+
+# Scala IDE specific Scala and Java development for Eclipse
+.cache-main
+.scala_dependencies
+.worksheet
+=======
+# ================================
+# Arquivos comuns de Java
+# ================================
+*.class
+*.jar
+*.war
+*.ear
+*.log
+ 
+# ================================
+# Pastas de build/output
+# ================================
+bin/
+build/
+target/
+out/
+ 
+# ================================
+# Eclipse / Spring Tool Suite (STS)
+# ================================
+.classpath
+.project
+.settings/
+.springBeans
+.factorypath
+.metadata/
+ 
+# ================================
+# IntelliJ IDEA
+# ================================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+ 
+# ================================
+# VS Code
+# ================================
+.vscode/
+ 
+# ================================
+# Arquivos de sistema (Windows / macOS / Linux)
+# ================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.swp
+*.swo
+>>>>>>> 9c97104a56b8fb217adca4d0b9751c02b6add1e3
