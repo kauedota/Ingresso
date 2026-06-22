@@ -1,6 +1,6 @@
 # 🎟️ Projeto Ingresso
 
-Este projeto foi desenvolvido como parte da **Atividade 05** de Programação Orientada a Objetos (POO).  
+Este projeto foi desenvolvido como parte da **Atividade da Generation** de Programação Orientada a Objetos (POO).  
 O objetivo é aplicar os conceitos de **Classe, Objeto e Métodos** em Java.
 
 ## 📖 Descrição
